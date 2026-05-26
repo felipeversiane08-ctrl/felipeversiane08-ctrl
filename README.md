@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá, eu sou Felipe Versiane 👋
 
-<!--
-**felipeversiane08-ctrl/felipeversiane08-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Ciência da Computação  
+🚀 Desenvolvedor em formação  
+📚 Focado em Python, SQL, Algoritmos e Desenvolvimento de Software
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias
+
+- Python
+- SQL
+- Git & GitHub
+- Banco de Dados
+- Programação Orientada a Objetos
+- Estruturas de Dados
+
+---
+
+## 📌 Projetos Acadêmicos
+
+✔️ Simulação de Máquina de Turing  
+✔️ Sistemas Distribuídos  
+✔️ Algoritmos de Ordenação  
+✔️ Banco de Dados  
+✔️ Computação Gráfica
+
+---
+
+## 📫 Contato
+
+📧 felipeversiane08@gmail.com
